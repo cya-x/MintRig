@@ -6,7 +6,9 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
+  const base = process.env.VITE_BASE_PATH || '/';
   return {
+    base,
     plugins: [
       react(),
       tailwindcss(),
@@ -14,31 +16,31 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+          id: './',
           name: 'MintRig — Aerial Prep Training',
           short_name: 'MintRig',
-          description: 'Mint-green aerial circus conditioning prep tracker for regular fitness gyms with timers, Google Calendar sync, and AI coach recaps.',
+          description: 'Mint-green aerial circus conditioning prep tracker for regular fitness gyms with timers, local backups, free Google Calendar links, and instant offline coach recaps.',
           theme_color: '#10996D',
           background_color: '#F5FAF7',
           display: 'standalone',
           orientation: 'portrait-primary',
-          start_url: '/',
-          scope: '/',
+          start_url: './',
+          scope: './',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: 'pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: 'pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: 'pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',

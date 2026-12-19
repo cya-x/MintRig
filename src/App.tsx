@@ -93,7 +93,7 @@ function MintRigApp() {
         <div className="space-y-8">
           <div className="flex items-center gap-2.5 px-2">
             <img
-              src="/pwa-192x192.png"
+              src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
               alt="MintRig"
               className="w-8 h-8 rounded-lg object-cover shrink-0"
             />
@@ -137,7 +137,7 @@ function MintRigApp() {
       <header className="lg:hidden sticky top-0 z-30 h-12 bg-[#F5FAF7]/90 backdrop-blur-md border-b border-[#DCEAE2] px-4 flex items-center justify-between pt-safe">
         <div className="flex items-center gap-2">
           <img
-            src="/pwa-192x192.png"
+            src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
             alt="MintRig"
             className="w-7 h-7 rounded-lg object-cover shrink-0"
           />
